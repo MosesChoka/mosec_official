@@ -79,6 +79,4 @@ test:
 #
 production:
   <<: *default
-  database: mosec_production
-  username: mosec
-  password: <%= ENV["MOSEC_DATABASE_PASSWORD"] %>
+  url: <%= ENV["DATABASE_URL"] %>
