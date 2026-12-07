@@ -6,14 +6,15 @@
     <meta name="description" content="Mosec offers professional web design, development, and data analytics services in Kenya. Contact us for custom solutions today!">
     <%= csrf_meta_tags %>
     <%= csp_meta_tag %>
-    <%= stylesheet_link_tag "tailwind", "inter-font", "data-turbo-track": "reload" %>
+    <%= stylesheet_link_tag "tailwind", "data-turbo-track": "reload" %>
     <%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
     <%= stylesheet_link_tag "lite-yt-embed", "data-turbo-track": "reload"%>
     <%= javascript_include_tag 'application', 'typing_effect','typing', 'data-turbolinks-track': 'reload' %>
     <%= javascript_include_tag 'lite-yt-embed'%>
     <%= javascript_importmap_tags %>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&display=swap">
   </head>
-  <body class="overflow-x-hidden md:overflow-x-hidden">
+  <body>
     <%= render 'layouts/components/header' %>
     <!-- Whatsaap floating button -->
     <!-- WhatsApp Floating Button with Tailwind CSS classes -->
@@ -24,6 +25,5 @@
     </a>
     <%= yield %>
     <%= render 'layouts/components/footer' %>
-    <script src="./node_modules/preline/dist/preline.js"></script>
   </body>
 </html>

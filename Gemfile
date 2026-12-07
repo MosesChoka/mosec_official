@@ -3,7 +3,7 @@ source "https://rubygems.org"
 ruby "3.3.5"
 
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
-gem "rails", "~> 7.1.3", ">= 7.1.3.4"
+gem "rails", "~> 8.0.0"
 
 gem 'dotenv-rails', groups: [:development, :test]
 # The original asset pipeline for Rails [https://github.com/rails/sprockets-rails]
@@ -11,6 +11,9 @@ gem "sprockets-rails"
 
 # Use postgresql as the database for Active Record
 gem "pg", "~> 1.1"
+
+# Speed U
+gem "rack-mini-profiler"
 
 gem "sitemap_generator"
 
@@ -29,7 +32,7 @@ gem "turbo-rails"
 gem "stimulus-rails"
 
 # Use Tailwind CSS [https://github.com/rails/tailwindcss-rails]
-gem "tailwindcss-rails", '~> 2.6.5'
+gem "tailwindcss-rails", "~>4"
 
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
 gem "jbuilder"

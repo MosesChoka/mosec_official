@@ -1,12 +1,12 @@
 <!-- component -->
 <div class="flex items-end w-full">
-  <footer class="w-full text-gray-700 bg-sky-50 font-roboto">
+  <footer class="w-full text-gray-700 bg-brand-50 font-roboto">
     <div class="container flex flex-col flex-wrap px-5 py-28 mx-auto md:items-center lg:items-start md:flex-row md:flex-no-wrap">
       <div class="flex-shrink-0 w-64 mx-auto text-center md:mx-0 md:text-left">
         <a href="https://mosec.co.ke" class="flex items-center justify-center font-medium text-gray-900 title-font md:justify-start">
           <%= image_tag("/assets/mosec-logo.webp", alt:"mosec-logo")%>
         </a>
-        <p class="mt-2 text-sm text-gray-500">Design, Code and Deploy!</p>
+        <p class="mt-2 text-sm/6 text-gray-700 font-roboto">Design, Code and Deploy!</p>
         <div class="mt-4">
           <span class="inline-flex justify-center mt-2 sm:ml-auto sm:mt-0 sm:justify-start">
             <a href="https://facebook.com/mosectech" class="text-gray-500 cursor-pointer hover:text-gray-700">
@@ -42,61 +42,61 @@
           </span>
         </div>
       </div>
-      <div class="flex flex-wrap flex-grow mt-10 -mb-10 text-center md:pl-20 md:mt-0 md:text-left">
+      <div class="flex flex-wrap flex-grow mt-10 -mb-10 text-center md:pl-20 md:mt-0 md:text-left text-gray-700 font-roboto text-sm/6">
         <div class="w-full px-4 lg:w-1/4 md:w-1/2">
           <h2 class="mb-3 text-sm font-medium tracking-widest text-blue-500 uppercase title-font">About</h2>
-          <nav class="mb-10 list-none">
+          <nav class="mb-10 list-none font-roboto text-sm/6">
             <li class="mt-3">
-              <%= link_to "Company" , about_path, class:"text-gray-500 cursor-pointer hover:text-gray-900"%>
+              <%= link_to "Company" , about_path, class:"text-gray-700 cursor-pointer hover:text-gray-900"%>
             </li>
             <li class="mt-3">
-              <%= link_to "Careers" ,contact_path, class:"text-gray-500 cursor-pointer hover:text-gray-900"%>
+              <%= link_to "Careers" ,contact_path, class:"text-gray-700 cursor-pointer hover:text-gray-900"%>
             </li>
             <li class="mt-3">
-              <%= link_to "Blog" ,blog_path, class:"text-gray-500 cursor-pointer hover:text-gray-900"%>
-            </li>
-          </nav>
-        </div>
-        <div class="w-full px-4 lg:w-1/4 md:w-1/2">
-          <h2 class="mb-3 text-sm font-medium tracking-widest text-blue-500 uppercase title-font">Support</h2>
-          <nav class="mb-10 list-none">
-            <li class="mt-3">
-              <a href="https://mosec.co.ke/contact" class="text-gray-500 cursor-pointer hover:text-gray-900">Contact Support</a>
-            </li>
-            <li class="mt-3">
-              <a href="https://mosec.co.ke/contact" class="text-gray-500 cursor-pointer hover:text-gray-900">Help Resources</a>
-            </li>
-            <li class="mt-3">
-              <a href="https://mosec.co.ke/contact" class="text-gray-500 cursor-pointer hover:text-gray-900">Release Updates</a>
+              <%= link_to "Blog" ,blog_path, class:"text-gray-700 cursor-pointer hover:text-gray-900"%>
             </li>
           </nav>
         </div>
         <div class="w-full px-4 lg:w-1/4 md:w-1/2">
-          <h2 class="mb-3 text-sm font-medium tracking-widest text-blue-500 uppercase title-font">Platform
+          <h2 class="mb-3 text-sm/6 font-medium tracking-widest text-blue-500 uppercase title-font">Support</h2>
+          <nav class="mb-10 list-none">
+            <li class="mt-3">
+              <a href="https://mosec.co.ke/contact" class="text-gray-700 font-roboto text-sm/6 cursor-pointer hover:text-gray-900">Contact Support</a>
+            </li>
+            <li class="mt-3">
+              <a href="https://mosec.co.ke/contact" class="text-gray-700 text-sm/6 cursor-pointer hover:text-gray-900">Help Resources</a>
+            </li>
+            <li class="mt-3">
+              <a href="https://mosec.co.ke/contact" class="text-gray-700 font-roboto text-sm/6 cursor-pointer hover:text-gray-900">Release Updates</a>
+            </li>
+          </nav>
+        </div>
+        <div class="w-full px-4 lg:w-1/4 md:w-1/2">
+          <h2 class="mb-3 text-sm/6 font-medium tracking-widest text-blue-500 uppercase title-font">Platform
           </h2>
-          <nav class="mb-10 list-none">
+          <nav class="mb-10 list-none text-sm/6 font-roboto">
             <li class="mt-3">
-              <a href="#" class="text-gray-500 cursor-pointer hover:text-gray-900">Terms &amp; Privacy</a>
+              <a href="#" class="text-gray-700 cursor-pointer hover:text-gray-900">Terms &amp; Privacy</a>
             </li>
             <li class="mt-3">
-              <a href="https://mosec.co.ke/contact" class="text-gray-500 cursor-pointer hover:text-gray-900">Pricing</a>
+              <a href="https://mosec.co.ke/contact" class="text-gray-700 cursor-pointer hover:text-gray-900">Pricing</a>
             </li>
             <li class="mt-3">
-              <a href="https://mosec.co.ke/contact" class="text-gray-500 cursor-pointer hover:text-gray-900">FAQ</a>
+              <a href="https://mosec.co.ke/contact" class="text-gray-700 cursor-pointer hover:text-gray-900">FAQ</a>
             </li>
           </nav>
         </div>
         <div class="w-full px-4 lg:w-1/4 md:w-1/2">
           <h2 class="mb-3 text-sm font-medium tracking-widest text-blue-500 uppercase title-font">Contact</h2>
-          <nav class="mb-10 list-none">
+          <nav class="mb-10 list-none text-sm/6 font-roboto">
             <li class="mt-3">
-              <a href="https://mosec.co.ke/contact" class="text-gray-500 cursor-pointer hover:text-gray-900">Send a Message</a>
+              <a href="https://mosec.co.ke/contact" class="text-gray-700 cursor-pointer hover:text-gray-900">Send a Message</a>
             </li>
             <li class="mt-3">
-              <a href="https://mosec.co.ke/contact" class="text-gray-500 cursor-pointer hover:text-gray-900">Request a Quote</a>
+              <a href="https://mosec.co.ke/contact" class="text-gray-700 cursor-pointer hover:text-gray-900">Request a Quote</a>
             </li>
             <li class="mt-3">
-              <a href="https://wa.me/254745138420" class="text-gray-500 cursor-pointer hover:text-gray-900">+254745138420</a>
+              <a href="https://wa.me/254745138420" class="text-gray-700 cursor-pointer hover:text-gray-900">+254745191213</a>
             </li>
           </nav>
         </div>
@@ -104,7 +104,7 @@
     </div>
     <div class="bg-gray-300">
       <div class="container px-5 py-4 mx-auto">
-        <p class="text-sm text-gray-700 capitalize text-center">Mosec © 2025 All rights reserved </p>
+        <p class="text-sm/6 text-gray-700 capitalize text-center">Mosec Digital Consultancy & Agency © 2026 All rights reserved </p>
       </div>
     </div>
   </footer>

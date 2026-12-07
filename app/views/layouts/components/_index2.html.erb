@@ -1,0 +1,106 @@
+<header class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 animate-fade-in">
+  <a href="/" class="flex items-center gap-2 text-xl font-bold text-ink">
+    <span class="grid size-9 place-items-center rounded-xl bg-gradient-to-br from-brand-500 to-leaf-500 text-white">D</span>
+    Dashly
+  </a>
+  <nav class="hidden items-center gap-8 text-sm font-medium text-ink/70 md:flex">
+    <a href="#features" class="transition hover:text-brand-600">Features</a>
+    <a href="#pricing" class="transition hover:text-brand-600">Pricing</a>
+    <a href="#about" class="transition hover:text-brand-600">About</a>
+  </nav>
+  <a href="#" class="rounded-full bg-ink px-5 py-2 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:bg-brand-700 hover:shadow-lg">Sign in</a>
+</header>
+<section class="relative overflow-hidden bg-gradient-to-b from-brand-50 to-white">
+  <div class="mx-auto grid max-w-7xl items-center gap-12 px-6 pt-10 pb-24 lg:grid-cols-2 lg:pt-20">
+    <%# ---------- Copy ---------- %>
+    <div>
+      <span class="animate-fade-up inline-flex items-center gap-2 rounded-full bg-white px-4 py-1.5 text-sm font-medium text-leaf-600 shadow-sm ring-1 ring-brand-200">
+        <span class="relative flex size-2">
+          <span class="absolute inline-flex size-full animate-ping rounded-full bg-leaf-400 opacity-75"></span>
+          <span class="relative inline-flex size-2 rounded-full bg-leaf-500"></span>
+        </span>
+        New: real-time team analytics
+      </span>
+      <h1 class="animate-fade-up delay-var mt-6 text-5xl/tight font-extrabold tracking-tight text-ink sm:text-6xl/tight" style="--delay: 120ms">
+        Turn your data into
+        <span class="bg-gradient-to-r from-brand-500 to-leaf-500 bg-clip-text text-transparent">decisions</span>
+        your team trusts.
+      </h1>
+      <p class="animate-fade-up delay-var mt-6 max-w-xl text-lg text-ink/70" style="--delay: 240ms">
+        Beautiful dashboards, shared in seconds. Present insights with confidence and keep everyone looking at the same numbers.
+      </p>
+      <div class="animate-fade-up delay-var mt-8 flex flex-wrap items-center gap-4" style="--delay: 360ms">
+        <a href="#" class="group inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-brand-600 to-leaf-500 px-7 py-3.5 font-semibold text-white shadow-lg shadow-brand-500/30 transition hover:-translate-y-0.5 hover:shadow-xl hover:shadow-leaf-500/30">
+          Start free trial
+          <svg class="size-4 transition-transform group-hover:translate-x-1" viewBox="0 0 20 20" fill="currentColor"><path d="M10.3 3.3a1 1 0 011.4 0l5 5a1 1 0 010 1.4l-5 5a1 1 0 01-1.4-1.4L13.6 10H4a1 1 0 110-2h9.6l-3.3-3.3a1 1 0 010-1.4z"/></svg>
+        </a>
+        <a href="#" class="rounded-full px-7 py-3.5 font-semibold text-ink ring-1 ring-ink/15 transition hover:bg-white hover:ring-brand-500">Watch demo</a>
+      </div>
+      <%# Stats with count-up %>
+      <dl class="animate-fade-up delay-var mt-12 grid max-w-md grid-cols-3 gap-6" style="--delay: 480ms">
+        <div>
+          <dt class="text-sm text-ink/60">Teams</dt>
+          <dd class="text-3xl font-bold text-ink"><span data-controller="counter" data-counter-target-value="12000" data-counter-suffix-value="+">0</span></dd>
+        </div>
+        <div>
+          <dt class="text-sm text-ink/60">Dashboards</dt>
+          <dd class="text-3xl font-bold text-ink"><span data-controller="counter" data-counter-target-value="85" data-counter-suffix-value="k">0</span></dd>
+        </div>
+        <div>
+          <dt class="text-sm text-ink/60">Uptime</dt>
+          <dd class="text-3xl font-bold text-ink"><span data-controller="counter" data-counter-target-value="99" data-counter-suffix-value="%">0</span></dd>
+        </div>
+      </dl>
+    </div>
+    <%# ---------- Visual ---------- %>
+    <div class="relative mx-auto w-full max-w-xl">
+      <%# Morphing blobs %>
+      <div class="absolute -top-8 -right-8 size-72 animate-blob bg-brand-200 blur-2xl"></div>
+      <div class="absolute -bottom-10 -left-6 size-64 animate-blob bg-leaf-400/30 blur-2xl [animation-delay:-5s]"></div>
+      <%# Hero image %>
+      <%= image_tag "hero-img.png",
+            alt: "Team presenting analytics dashboards",
+            class: "relative z-10 w-full animate-float drop-shadow-2xl motion-reduce:animate-none",
+            loading: "eager" %>
+      <%# Floating chips %>
+      <div class="animate-pop-in delay-var absolute top-6 -left-2 z-20 sm:-left-8" style="--delay: 700ms">
+        <div class="animate-float-slow flex items-center gap-3 rounded-2xl bg-white/90 px-4 py-3 shadow-xl ring-1 ring-brand-200 backdrop-blur motion-reduce:animate-none">
+          <span class="grid size-10 place-items-center rounded-xl bg-leaf-500/15 text-leaf-600">
+            <svg class="size-5" viewBox="0 0 20 20" fill="currentColor"><path d="M3 12l4-4 3 3 6-6v4h2V3h-7v2h4l-5 5-3-3-5 5z"/></svg>
+          </span>
+          <div>
+            <p class="text-xs text-ink/60">Revenue</p>
+            <p class="text-sm font-bold text-ink">+24.5%</p>
+          </div>
+        </div>
+      </div>
+      <div class="animate-pop-in delay-var absolute right-0 bottom-10 z-20 sm:-right-6" style="--delay: 900ms">
+        <div class="animate-float flex w-48 flex-col gap-2 rounded-2xl bg-white/90 px-4 py-3 shadow-xl ring-1 ring-brand-200 backdrop-blur motion-reduce:animate-none">
+          <p class="text-xs text-ink/60">Goal progress</p>
+          <div class="h-2 overflow-hidden rounded-full bg-brand-200">
+            <div class="h-full origin-left animate-draw-bar delay-var rounded-full bg-gradient-to-r from-brand-500 to-leaf-500" style="width: 78%; --delay: 1200ms"></div>
+          </div>
+          <p class="text-sm font-bold text-ink">78% complete</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<%# ---------- Scroll-reveal example section ---------- %>
+<section id="features" class="mx-auto max-w-7xl px-6 py-24">
+  <h2 data-controller="reveal"
+      class="text-center text-3xl font-bold text-ink opacity-0 translate-y-6 transition duration-700 data-[visible]:translate-y-0 data-[visible]:opacity-100">
+    Everything your team needs
+  </h2>
+  <div class="mt-12 grid gap-6 md:grid-cols-3">
+    <% [["Live charts", "Data refreshes as it changes."], ["Share anywhere", "One link, always up to date."], ["Team access", "Roles and permissions built in."]].each_with_index do |(title, text), i| %>
+      <div data-controller="reveal"
+           style="transition-delay: <%= i * 120 %>ms"
+           class="rounded-3xl bg-brand-50 p-8 opacity-0 translate-y-8 transition duration-700 hover:-translate-y-1 hover:shadow-xl data-[visible]:translate-y-0 data-[visible]:opacity-100">
+        <div class="mb-4 size-12 rounded-2xl bg-gradient-to-br from-brand-500 to-leaf-500"></div>
+        <h3 class="text-lg font-semibold text-ink"><%= title %></h3>
+        <p class="mt-2 text-ink/70"><%= text %></p>
+      </div>
+    <% end %>
+  </div>
+</section>
