@@ -1,14 +1,14 @@
-<div class="w-full md:h-[75vh] rounded-b-md flex flex-col md:flex-row justify-center bg-brand-50 mx-auto">
-  <div class="flex flex-col items-center justify-center md:mx-auto md:mb-24">
+<div class="min-w-full md:h-[75vh] rounded-b-md flex flex-col md:flex-row justify-center bg-brand-50 mx-auto overflow-x-clip">
+  <div class="flex flex-col items-center justify-center mx-auto  md:mx-auto md:mb-24">
   <div class="grid grid-rows-2 gap-y-0  md:gap-y-0  mx-auto ">
     <div class="mt-auto">
       <p class="font-roboto font-semibold text-sm/6 text-wrap text-brand-green w-sm md:w-xl md:pl-20">SOFTWARE DEVELOPMENT | DATA ANALYTICS | DIGITAL MARKETING </p>
     </div>
-    <div class="md:pl-20 mt-2 md:mt-4 w-[400px] md:w-3xl">
+    <div class="md:pl-20 mt-2 md:mt-4 min-w-[400px] md:w-3xl">
       <h1 class="text-left font-roboto font-bold md:text-4xl text-sm/8 text-black leading-10">Transform Your Business with <span class="text-blue-700 md:text-4xl">Technology and Data</span></h1>
       <p class="font-thin text-sm/6 lg:text-base/6 pt-2 md:py-4 md:text-justify"> We help businesses grow, work smarter and make better decisions through <span class="md:block"/> software development, data analytics and digital marketing</p>
     </div>
-    <div class="grid grid-cols-2 gap-x-4 md:gap-x-1 w-[400px] font-roboto items-center mt-4 md:mt-8 md:ml-20 mb-4" >
+    <div class="grid grid-cols-2 gap-x-1 md:gap-x-1 max-w-[400px] font-roboto items-center mt-4 md:mt-8 md:ml-20 mb-4" >
       <div class="group relative overflow-hidden shadow-cyan-glow text-white font-roboto md:font-semibold text-center md:text-base text-xs bg-brand-blue p-2 border rounded-xl  uppercase cursor-pointer">
         <span class="absolute inset-0 -translate-x-full bg-brand-green transition-transform duration-350 ease-in-out group-hover:translate-x-0"></span>
         <%= link_to "Our Services", services_path, class:"relative z-10 font-roboto " %>
@@ -57,21 +57,21 @@
   <div>
     <p class="font-roboto font-thin text-center text-base text-sm/6 md:text-1xl m-3 sm:m-2 text-brand-blue">Establish your businesses on the internet today. Realize your full digital potential, at fair rates.</p>
   </div>
-  <div class="flex flex-col-2 flex-wrap gap-2 lg:flex-nowrap w-full justify-center">
-    <div class="w-80 lg:w-lg md:h-[32rem] bg-white-300 mt-12 md:mt-24 md:mr-6 md:ml-8 bg-brand-50 rounded-2xl md:mb-10 shadow-cyan-glow">
+  <div class="flex flex-col-2 flex-wrap gap-x-2 lg:flex-nowrap w-full justify-center md:justify-evenly md:px-16">
+    <div class="w-80 lg:min-w-[400px] md:max-h-[28rem] bg-white-300 mt-12 md:mt-24  bg-brand-50 rounded-2xl md:mb-10 shadow-cyan-glow">
       <div class="w-full md:h-fit border-[1.5px] border-brand-200 p-5 p-8 rounded-2xl">
         <%= image_tag "black-woman.png", alt:"woman_illustration", class:" w-md lg:w-lg object-cover object-center z-10 mx-auto" %>
       </div>
     </div>
-    <div class="relative w-2xl md:w-6xl flex flex-wrap gap-4 md:gap-5 lg:mt-8">
-      <div class=" w-md lg:w-lg h-70 md:h-[20rem] mt-2 mx-auto md:mx-none  rounded-sm  bg-gray-50 shadow-lg md:transition md:ease-in-out md:delay-150">
-        <div class="w-[50px] m-4 rounded-2xl bg-brand-700 py-3 md:mt-8">
+    <div class="md:grid grid-cols-2 w-4xl md:max-w-18xl gap-4 lg:mt-8 justify-items-center md:justify-items-start mt-6">
+      <div class=" w-sm lg:min-w-[420px] h-70 md:max-h-[20rem] mt-2  rounded-sm  bg-gray-50 shadow-lg md:transition md:ease-in-out md:delay-150">
+        <div class="w-[50px] m-4 rounded-2xl bg-brand-700 py-3 md:mt-6">
           <svg class="w-8 mx-auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" class="size-6">
             <path d="M10.5 18a.75.75 0 0 0 0 1.5h3a.75.75 0 0 0 0-1.5h-3Z" />
             <path fill-rule="evenodd" d="M7.125 1.5A3.375 3.375 0 0 0 3.75 4.875v14.25A3.375 3.375 0 0 0 7.125 22.5h9.75a3.375 3.375 0 0 0 3.375-3.375V4.875A3.375 3.375 0 0 0 16.875 1.5h-9.75ZM6 4.875c0-.621.504-1.125 1.125-1.125h9.75c.621 0 1.125.504 1.125 1.125v14.25c0 .621-.504 1.125-1.125 1.125h-9.75A1.125 1.125 0 0 1 6 19.125V4.875Z" clip-rule="evenodd" />
           </svg>
         </div>
-        <h2 class="ml-2 font-bold text-brand-600 pb-3 md:pb-6">Website Design</h2>
+        <h2 class="ml-2 font-bold text-brand-600 pb-3">Website Design</h2>
       
         <ul class="list-check list-inside pl-2 space-y-3">
           <% ["Mobile-first layouts","interfaces that match your brand","fast accessible pages"].each do |service| %>
@@ -80,7 +80,7 @@
             </li>
           <% end %>
         </ul>
-        <div class="group py-5 md:pt-8">
+        <div class="group py-5">
           <%= link_to "Learn more", services_path, class:"ml-2 text-sm font-roboto text-leaf-400 lowercase"%>
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="inline-block size-6 transition-transform duration-200 ease-out group-hover:translate-x-1">
             <path fill-rule="evenodd" d="M2 10a.75.75 0 0 1 .75-.75h12.59l-2.1-1.95a.75.75 0 1 1 1.02-1.1l3.5 3.25a.75.75 0 0 1 0 1.1l-3.5 3.25a.75.75 0 1 1-1.02-1.1l2.1-1.95H2.75A.75.75 0 0 1 2 10Z" clip-rule="evenodd" />
@@ -88,8 +88,8 @@
 
         </div>
       </div>
-      <div class="w-md lg:w-lg h-70 md:h-[20rem] mx-auto mt-2 rounded-sm bg-green-50 shadow-lg transition ease-in-out delay-150">
-        <div class="w-[50px] m-4 rounded-2xl bg-leaf-600 py-3 md:mt-8">
+      <div class="w-sm lg:min-w-[420px] h-70 md:max-h-[20rem] mt-2 rounded-sm bg-green-50 shadow-lg transition ease-in-out delay-150">
+        <div class="w-[50px] m-4 rounded-2xl bg-leaf-600 py-3 md:mt-6">
           <svg class="w-8 mx-auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" class="size-6">
             <path d="M21.721 12.752a9.711 9.711 0 0 0-.945-5.003 12.754 12.754 0 0 1-4.339 2.708 18.991 18.991 0 0 1-.214 4.772 17.165 17.165 0 0 0 5.498-2.477ZM14.634 15.55a17.324 17.324 0 0 0 .332-4.647c-.952.227-1.945.347-2.966.347-1.021 0-2.014-.12-2.966-.347a17.515 17.515 0 0 0 .332 4.647 17.385 17.385 0 0 0 5.268 0ZM9.772 17.119a18.963 18.963 0 0 0 4.456 0A17.182 17.182 0 0 1 12 21.724a17.18 17.18 0 0 1-2.228-4.605ZM7.777 15.23a18.87 18.87 0 0 1-.214-4.774 12.753 12.753 0 0 1-4.34-2.708 9.711 9.711 0 0 0-.944 5.004 17.165 17.165 0 0 0 5.498 2.477ZM21.356 14.752a9.765 9.765 0 0 1-7.478 6.817 18.64 18.64 0 0 0 1.988-4.718 18.627 18.627 0 0 0 5.49-2.098ZM2.644 14.752c1.682.971 3.53 1.688 5.49 2.099a18.64 18.64 0 0 0 1.988 4.718 9.765 9.765 0 0 1-7.478-6.816ZM13.878 2.43a9.755 9.755 0 0 1 6.116 3.986 11.267 11.267 0 0 1-3.746 2.504 18.63 18.63 0 0 0-2.37-6.49ZM12 2.276a17.152 17.152 0 0 1 2.805 7.121c-.897.23-1.837.353-2.805.353-.968 0-1.908-.122-2.805-.353A17.151 17.151 0 0 1 12 2.276ZM10.122 2.43a18.629 18.629 0 0 0-2.37 6.49 11.266 11.266 0 0 1-3.746-2.504 9.754 9.754 0 0 1 6.116-3.985Z" />
           </svg>
@@ -104,7 +104,7 @@
           <% end %>
         </ul>
 
-        <div class="group py-5 md:pt-8">
+        <div class="group py-5">
           <%= link_to "Learn more", services_path, class:"ml-2 text-sm font-roboto text-leaf-400 lowercase"%>
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="inline-block size-6 transition-transform duration-200 ease-out group-hover:translate-x-1">
             <path fill-rule="evenodd" d="M2 10a.75.75 0 0 1 .75-.75h12.59l-2.1-1.95a.75.75 0 1 1 1.02-1.1l3.5 3.25a.75.75 0 0 1 0 1.1l-3.5 3.25a.75.75 0 1 1-1.02-1.1l2.1-1.95H2.75A.75.75 0 0 1 2 10Z" clip-rule="evenodd" />
@@ -112,8 +112,8 @@
 
         </div>
       </div>
-      <div class="w-md lg:w-lg h-70 md:h-[20rem] mx-auto mt-2 rounded-sm bg-gray-50 md:bg-green-50 shadow-lg transition ease-in-out delay-150">
-        <div class="w-[50px] m-4 rounded-2xl bg-leaf-600 py-3 md:mt-8">
+      <div class="w-sm lg:min-w-[420px] h-70 md:max-h-[20rem] mt-2 rounded-sm bg-gray-50 md:bg-green-50 shadow-lg transition ease-in-out delay-150">
+        <div class="w-[50px] m-4 rounded-2xl bg-leaf-600 py-3 md:mt-6">
           <svg class="w-8 mx-auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" class="size-6">
             <path fill-rule="evenodd" d="M12 6.75a5.25 5.25 0 0 1 6.775-5.025.75.75 0 0 1 .313 1.248l-3.32 3.319c.063.475.276.934.641 1.299.365.365.824.578 1.3.64l3.318-3.319a.75.75 0 0 1 1.248.313 5.25 5.25 0 0 1-5.472 6.756c-1.018-.086-1.87.1-2.309.634L7.344 21.3A3.298 3.298 0 1 1 2.7 16.657l8.684-7.151c.533-.44.72-1.291.634-2.309A5.342 5.342 0 0 1 12 6.75ZM4.117 19.125a.75.75 0 0 1 .75-.75h.008a.75.75 0 0 1 .75.75v.008a.75.75 0 0 1-.75.75h-.008a.75.75 0 0 1-.75-.75v-.008Z" clip-rule="evenodd" />
             <path d="m10.076 8.64-2.201-2.2V4.874a.75.75 0 0 0-.364-.643l-3.75-2.25a.75.75 0 0 0-.916.113l-.75.75a.75.75 0 0 0-.113.916l2.25 3.75a.75.75 0 0 0 .643.364h1.564l2.062 2.062 1.575-1.297Z" />
@@ -136,8 +136,8 @@
 
         </div>
       </div>
-      <div class="w-md lg:w-lg h-70 md:h-[20rem] mx-auto mt-2 rounded-sm bg-green-50 md:bg-gray-50 shadow-lg transition ease-in-out delay-150">
-        <div class="w-[50px] m-4 rounded-2xl bg-brand-700 py-3 md:mt-8">
+      <div class="w-sm lg:min-w-[420px] h-70 md:max-h-[20rem] mt-2 rounded-sm bg-green-50 md:bg-gray-50 shadow-lg transition ease-in-out delay-150">
+        <div class="w-[50px] m-4 rounded-2xl bg-brand-700 py-3 md:mt-6">
           <svg class="w-8 mx-auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" class="size-6">
             <path fill-rule="evenodd" d="M2.25 13.5a8.25 8.25 0 0 1 8.25-8.25.75.75 0 0 1 .75.75v6.75H18a.75.75 0 0 1 .75.75 8.25 8.25 0 0 1-16.5 0Z" clip-rule="evenodd" />
             <path fill-rule="evenodd" d="M12.75 3a.75.75 0 0 1 .75-.75 8.25 8.25 0 0 1 8.25 8.25.75.75 0 0 1-.75.75h-7.5a.75.75 0 0 1-.75-.75V3Z" clip-rule="evenodd" />
@@ -152,7 +152,7 @@
           <% end %>
         </ul>
 
-        <div class="group py-5 md:pt-8">
+        <div class="group py-5">
           <%= link_to "Learn more", services_path, class:"ml-2 text-sm font-roboto text-leaf-400 lowercase"%>
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="inline-block size-6 transition-transform duration-200 ease-out group-hover:translate-x-1">
             <path fill-rule="evenodd" d="M2 10a.75.75 0 0 1 .75-.75h12.59l-2.1-1.95a.75.75 0 1 1 1.02-1.1l3.5 3.25a.75.75 0 0 1 0 1.1l-3.5 3.25a.75.75 0 1 1-1.02-1.1l2.1-1.95H2.75A.75.75 0 0 1 2 10Z" clip-rule="evenodd" />
