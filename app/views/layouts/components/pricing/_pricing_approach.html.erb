@@ -1,0 +1,178 @@
+<section class="relative overflow-hidden bg-white py-16 md:py-24">
+
+  <div class="mx-auto max-w-screen-2xl px-5 sm:px-8 lg:px-12 xl:px-16">
+
+    <div class="grid grid-cols-1 lg:grid-cols-[0.85fr_1.00fr] items-center gap-8">
+
+      <!-- Image -->
+      <div class="relative mx-auto w-full max-w-md lg:max-w-none">
+        <div class="overflow-hidden w-96 h-lg rounded-2xl shadow-lg shadow-cyan-900/20">
+          <%= image_tag "man_on_phone.webp",
+              alt: "Professional discussing digital solutions",
+              class:"w-full object-cover" %>
+        </div>
+      </div>
+
+
+      <!-- Content -->
+      <div class="font-roboto">
+
+        <!-- Section Label -->
+        <span class="inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-wider text-brand-green">
+          <i data-lucide="badge-check" class="h-4 w-4"></i>
+          Our Pricing Approach
+        </span>
+
+
+        <!-- Heading -->
+        <h2 class="mt-5 text-sm md:text-2xl font-bold leading-tight tracking-tight text-[#0a0F14]">
+          Flexible Digital Solutions for
+          <span class="text-brand-blue">Every Stage</span>
+          of Your Business
+        </h2>
+
+
+        <!-- Description -->
+        <p class="mt-5 text-sm md:text-base leading-relaxed text-gray-600">
+          Whether you're establishing your online presence, growing your
+          business or investing in custom digital solutions, we have a
+          package designed to meet your needs.
+        </p>
+
+
+        <!-- Package Prices -->
+        <div class="mt-8 space-y-4">
+
+          <!-- Business Launch -->
+          <div class="flex items-center justify-between gap-4 border-b border-gray-100 pb-4">
+
+            <div class="flex items-center gap-3">
+              <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-blue-50 text-brand-blue">
+                <i data-lucide="rocket" class="h-5 w-5"></i>
+              </div>
+
+              <span class="text-sm md:text-base font-medium text-gray-700">
+                Business Launch
+              </span>
+            </div>
+
+            <span class="whitespace-nowrap text-sm md:text-base font-bold text-brand-blue">
+              KSh 35,000
+            </span>
+
+          </div>
+
+
+          <!-- Business Growth -->
+          <div class="flex items-center justify-between gap-4 border-b border-gray-100 pb-4">
+
+            <div class="flex items-center gap-3">
+              <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-green-50 text-brand-green">
+                <i data-lucide="chart-no-axes-combined" class="h-5 w-5"></i>
+              </div>
+
+              <span class="text-sm md:text-base font-medium text-gray-700">
+                Business Growth
+              </span>
+            </div>
+
+            <span class="whitespace-nowrap text-sm md:text-base font-bold text-brand-blue">
+              KSh 60,000
+            </span>
+
+          </div>
+
+
+          <!-- Digital Transformation -->
+          <div class="flex items-center justify-between gap-4 border-b border-gray-100 pb-4">
+
+            <div class="flex items-center gap-3">
+              <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-blue-50 text-brand-blue">
+                <i data-lucide="gem" class="h-5 w-5"></i>
+              </div>
+
+              <span class="text-sm md:text-base font-medium text-gray-700">
+                Digital Transformation
+              </span>
+            </div>
+
+            <span class="whitespace-nowrap text-sm md:text-base font-bold text-brand-blue">
+              From KSh 120,000
+            </span>
+
+          </div>
+
+        </div>
+
+
+        <!-- Pricing Note -->
+        <p class="mt-6 text-sm leading-relaxed text-gray-600">
+          All packages have a one-time development fee. Domain registration,
+          hosting and ongoing maintenance are billed separately.
+        </p>
+
+
+        <!-- Maintenance Note -->
+        <p class="mt-4 text-sm font-semibold text-gray-800">
+          We also offer flexible maintenance plans to keep your website
+          secure, updated and running smoothly.
+        </p>
+
+
+        <!-- CTA -->
+        <div class="mt-8">
+
+          <%= link_to root_path(anchor: "pricing"),
+              class: "flex w-full items-center justify-center gap-3 rounded-xl bg-brand-green px-6 py-4 text-sm md:text-base font-semibold text-white shadow-lg shadow-green-900/20 transition duration-300 hover:bg-green-800 hover:-translate-y-1" do %>
+
+            EXPLORE OUR PACKAGES
+
+            <i data-lucide="arrow-right" class="h-5 w-5"></i>
+
+          <% end %>
+
+        </div>
+
+      </div>
+
+    </div>
+    <!-- Maintenance Support Banner -->
+<div class="mt-14 md:mt-16 rounded-2xl border border-cyan-100 bg-gradient-to-r from-blue-50 via-blue-50 to-green-50 p-6 md:p-8">
+
+  <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
+
+    <!-- Icon and Content -->
+    <div class="flex flex-col sm:flex-row items-center gap-5 text-center sm:text-left">
+
+      <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-white text-brand-green shadow-sm">
+        <i data-lucide="headset" class="h-7 w-7"></i>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-bold text-[#0a0F14]">
+          Need Continued Support?
+        </h3>
+
+        <p class="mt-2 text-sm md:text-base leading-relaxed text-gray-600">
+          Explore our flexible website maintenance plans to keep
+          your site secure and up to date.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- CTA -->
+    <%= link_to pricing_path(anchor: "maintenance"),
+        class: "inline-flex shrink-0 items-center gap-2 whitespace-nowrap font-semibold text-sm text-brand-green transition hover:text-brand-blue" do %>
+
+      View Maintenance Plans
+
+      <i data-lucide="arrow-right" class="h-4 w-4"></i>
+
+    <% end %>
+
+  </div>
+
+</div>
+  </div>
+</section>

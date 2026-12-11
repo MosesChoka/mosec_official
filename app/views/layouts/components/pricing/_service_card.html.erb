@@ -1,0 +1,26 @@
+<div class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm hover:shadow-md transition">
+  <div class="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-blue-50 text-brand-blue">
+    <i data-lucide="<%= service[:icon] %>" class="h-6 w-6"></i>
+  </div>
+
+  <h3 class="text-lg font-semibold text-gray-900">
+    <%= service[:name] %>
+  </h3>
+
+  <p class="mt-2 text-sm leading-relaxed text-gray-600">
+    <%= service[:description] %>
+  </p>
+
+  <div class="mt-5">
+    <span class="text-sm text-gray-500">Starting from</span>
+    <p class="text-2xl font-bold text-brand-blue">
+      KSh <%= number_with_delimiter(service[:price]) %>
+    </p>
+  </div>
+
+  <%= link_to "/contact",
+      class: "mt-6 inline-flex items-center gap-2 font-medium text-brand-blue hover:text-brand-green transition" do %>
+    Get a Quote
+    <i data-lucide="arrow-right" class="h-4 w-4"></i>
+  <% end %>
+</div>

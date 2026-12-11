@@ -2,6 +2,13 @@
 import "@hotwired/turbo-rails"
 import "controllers"
 
+// Initialize Lucide icons
+document.addEventListener("turbo:load", () => {
+	if (window.lucide) {
+		window.lucide.createIcons();
+	}
+});
+
 async function initMap() {
     // Request needed libraries.
     const { Map } = await google.maps.importLibrary("maps");
@@ -26,5 +33,7 @@ async function initMap() {
     
 
   }
-  
-  initMap();
+
+if  (document.getElementById("map")){
+	initMap();
+}

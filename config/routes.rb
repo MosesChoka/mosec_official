@@ -1,4 +1,5 @@
 Rails.application.routes.draw do
+  get 'pricing', to:"pricing#index"
   # other routes
   root 'pages#home'
   get 'about', to:'pages#about'
