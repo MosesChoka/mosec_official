@@ -291,15 +291,22 @@
     </div>
   </div>
 </div>
-<h3 id="typing-effect" class="font-roboto font-thin text-left text-2xl pt-8 md:pt-24 md:mx-10">OUR <span class="text-blue-500">STORY</span></h3>
+<h3 id="typing-effect" class="font-roboto font-thin text-left text-2xl pt-8 md:pt-24 md:mx-20">OUR <span class="text-brand-blue">STORY</span></h3>
 <%= render "layouts/components/aboutmosec"%>
-<div class="font-roboto bg-brand-50 sm:h-75vh pb-6 md:pb-18 md:mt-24">
+<div class="font-roboto sm:h-75vh md:mt-24">
   <%= render "layouts/components/testimonials" %>
 </div>
+
+<%= render "layouts/components/location" %>
+
+<% map_markers = (@places || []).map { |p| { name: p.name, lat: p.latitude, lng: p.longitude } } %>
+
 <div id="map" class="font-roboto bg-brand-50">
+  <div data-controller="map"
+       data-map-lat-value="-4.020609"
+       data-map-lng-value="39.678760"
+       data-map-zoom-value="12"
+       data-map-markers-value="<%= map_markers.to_json %>"
+       class="min-h-[400px] w-full relative z-0">
+  </div>
 </div>
-<!-- prettier-ignore -->
-<script>
-  (g=>{var h,a,k,p="The Google Maps JavaScript API",c="google",l="importLibrary",q="__ib__",m=document,b=window;b=b[c]||(b[c]={});var d=b.maps||(b.maps={}),r=new Set,e=new URLSearchParams,u=()=>h||(h=new Promise(async(f,n)=>{await (a=m.createElement("script"));e.set("libraries",[...r]+"");for(k in g)e.set(k.replace(/[A-Z]/g,t=>"_"+t[0].toLowerCase()),g[k]);e.set("callback",c+".maps."+q);a.src=`https://maps.${c}apis.com/maps/api/js?`+e;d[q]=f;a.onerror=()=>h=n(Error(p+" could not load."));a.nonce=m.querySelector("script[nonce]")?.nonce||"";m.head.append(a)}));d[l]?console.warn(p+" only loads once. Ignoring:",g):d[l]=(f,...n)=>r.add(f)&&u().then(()=>d[l](f,...n))})
-          ({ key: "<%= ENV['GOOGLE_MAPS_API']%>", v: "daily"});
-</script>

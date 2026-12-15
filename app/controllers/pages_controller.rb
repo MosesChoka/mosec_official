@@ -1,5 +1,6 @@
 class PagesController < ApplicationController
   def home
+    @places= Place.mappable
   end
 
   def about
