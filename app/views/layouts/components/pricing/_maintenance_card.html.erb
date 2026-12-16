@@ -1,14 +1,14 @@
 <div class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm hover:shadow-md transition">
-  <h3 class="text-xl font-semibold text-gray-900">
+  <h3 class="text-base font-semibold text-gray-900">
     <%= plan[:name] %>
   </h3>
 
-  <p class="mt-2 text-sm text-gray-600">
+  <p class="mt-2 text-sm/8 text-gray-600">
     <%= plan[:description] %>
   </p>
 
   <div class="mt-5">
-    <span class="text-3xl font-bold text-brand-blue">
+    <span class="text-sm font-bold text-brand-blue">
       KSh <%= number_with_delimiter(plan[:price]) %>
     </span>
     <span class="text-sm text-gray-500">/ month</span>
@@ -24,5 +24,5 @@
   </ul>
 
   <%= link_to "Get Started", "/contact",
-      class: "mt-7 block w-full rounded-lg bg-brand-blue px-5 py-3 text-center font-medium text-white hover:bg-brand-green transition" %>
+      class: "mt-7 block text-sm w-full rounded-lg bg-brand-blue px-5 py-3 text-center font-medium text-white hover:bg-brand-green transition" %>
 </div>

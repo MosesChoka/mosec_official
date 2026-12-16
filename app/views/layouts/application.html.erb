@@ -1,9 +1,13 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title>Web Applications development, Data Analytics, AI automation & Research Services in Kenya | Mosec</title>
+    <title><%= content_for?(:title) ? yield(:title) : "Mosec Digital Consultancy | Kenya" %></title>
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
-    <meta name="description" content="Mosec provides custom website design and development,ai automation, data analytics, visualization and research services in Kenya. Turn ideas and data into business results.">
+    <meta name="description" 
+    content="<%= content_for?(:meta_description) ? yield(:meta_description) : 'Mosec provides custom website design and development,ai automation, data analytics and research services in Kenya'%>">
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="<%= request.base_url + request.path %>">
     <%= csrf_meta_tags %>
     <%= csp_meta_tag %>
     <%= stylesheet_link_tag "tailwind", "data-turbo-track": "reload" %>

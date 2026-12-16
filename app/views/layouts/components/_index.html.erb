@@ -264,8 +264,8 @@
 <div class="py-6 md:py-8 mt-8">
   <p class="font-roboto font-light text-1xl text-center text-brand-ink mb-4 md:mb-8 mx-28">Some of the projects we have worked on include the following </p>
   <h3 class="font-roboto font-bold text-2xl sm:text-4xl text-center text-brand-blue"> Portfolio </h3>
-  <div class="mt-8 mx-20 flex flex-col md:flex-row justify-around items-center">
-    <div class="my-4 w-[320px] h-80 sm:w-[350px] sm:h-96 border-2 border-gray-100 shadow-2xl rounded-br-3xl hover:border-blue-500 transition-all ease-in-out">
+  <div class="mt-8 mx-20 gap-3 flex flex-col md:flex-row justify-around items-center">
+    <div class="my-4 w-[320px] h-80 sm:w-[350px] sm:h-96 border-2 border-gray-100 shadow-2xl rounded-br-4xl rounded-tl-4xl hover:border-blue-500 transition-all ease-in-out">
       <%= image_tag("/assets/my_logo.png", alt:"man", class:"w-[250px] h-20 sm:w-[350px] sm:h-40")%>
       <div class="p-4">
         <h4 class="font-bold py-1"> DataSessions </h4>
@@ -273,7 +273,7 @@
         <div class="my-3"><button class="px-4 sm:px-8 bg-white bg-opacity-10 py-1 md:py-2 border border-blue-500 rounded-md">Check Project</button></div>
       </div>
     </div>
-    <div class="my-4 w-[320px] h-80 sm:w-[350px] sm:h-96 border-2 border-gray-100 shadow-2xl rounded-br-3xl hover:border-blue-500 transition-all ease-in-out">
+    <div class="overflow-hidden my-4 w-[320px] h-80 sm:w-[350px] sm:h-96 border-2 border-gray-100 shadow-2xl rounded-br-4xl rounded-tl-4xl hover:border-blue-500 transition-all ease-in-out">
       <%= image_tag("/assets/hero-img.png", alt:"man", class:"w-[250px] h-20 sm:w-[350px] sm:h-40")%>
       <div class="p-4">
         <h4 class="font-bold py-1"> Stand-Up </h4>
@@ -281,7 +281,7 @@
         <div class="my-3"><button class="px-4 sm:px-8 bg-white bg-opacity-10 py-1 md:py-2 border border-green-500 rounded-md">Check Project</button></div>
       </div>
     </div>
-    <div class="my-4 w-[320px] h-80 sm:w-[350px] sm:h-96 border-2 border-gray-100 shadow-2xl rounded-br-3xl hover:border-blue-500 transition-all ease-in-out">
+    <div class="overflow-hidden my-4 w-[320px] h-80 sm:w-[350px] sm:h-96 border-2 border-gray-100 shadow-2xl rounded-br-4xl rounded-tl-4xl  hover:border-blue-500 transition-all ease-in-out">
       <%= image_tag("/assets/mosec-logo.webp", alt:"man", class:"w-[250px] h-20 w-[350px] sm:h-40 ")%>
       <div class="p-4">
         <h4 class="font-bold py-1"> Mosec </h4>
@@ -291,7 +291,7 @@
     </div>
   </div>
 </div>
-<h3 id="typing-effect" class="font-roboto font-thin text-left text-2xl pt-8 md:pt-24 md:mx-20">OUR <span class="text-brand-blue">STORY</span></h3>
+<h3 id="typing-effect" class="font-roboto font-thin text-left text-2xl pt-8 md:pt-24 mx-4 md:mx-20 ">OUR <span class="text-brand-blue">STORY</span></h3>
 <%= render "layouts/components/aboutmosec"%>
 <div class="font-roboto sm:h-75vh md:mt-24">
   <%= render "layouts/components/testimonials" %>

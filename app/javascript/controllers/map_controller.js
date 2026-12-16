@@ -31,14 +31,6 @@ export default class extends Controller {
 	  )
 
 	  // Custom blue marker with a green ring
-  	const icon = L.divIcon({
-    		className: '',
-    		html: '<div class="w-6 h-6 rounded-full bg-[#2b7fff] border-4 border-white ring-4 ring-emerald-500/50 shadow-lg"></div>',
-    		iconSize: [24, 24],
-    		iconAnchor: [12, 12]
-  		});
-
-  	  L.marker(pos, { icon }).addTo(map);
 
 
 	    // Enable scroll zoom only after the map is clicked
